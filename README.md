@@ -1,2 +1,6 @@
-# sampleworkdev
-developement work sample 
+ls
+ls -a
+mkdir
+rmdir
+rm
+ll
